@@ -6,11 +6,11 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026).
 
 | Day | Puzzle | Part 1 | Part 2 | Solutions |
 |:---:|--------|:------:|:------:|-----------|
-| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Python](aoc_python/day01.py), [Java (Stream API)](aoc_java/src/main/java/com/mia_princz/aoc/common/day01/Day01.java), [Java (Enterprise Edition)](aoc_java/src/main/java/com/mia_princz/aoc/common/day01/enterprise) |
+| 1 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Python](aoc_python/day01.py), [Java (Stream API)](aoc_java/src/main/java/com/mia_princz/aoc/common/day01/Day01.java), [Java EE](aoc_java/src/main/java/com/mia_princz/aoc/common/day01/enterprise) |
 
 ## Day 1: how a joke got out of hand
 
-Day 1 is a short puzzle: count the IDs, then multiply the three most common ones (and in part 2, the three least common ones). It started with a joke about how a "proper" enterprise Java team would solve it, and the joke turned into a working solution.
+Day 1 is a short puzzle: count the IDs, then multiply the three most common ones (and in part 2, the three least common ones). It started with a joke about how a "proper" enterprise Java solution would solve this problem.
 
 The **Enterprise Edition** is 38 classes, including:
 
@@ -30,14 +30,14 @@ From Day 2 on, I'm solving the puzzles **in Python only**. Writing every day in 
 ## Project structure
 
 ```
-aoc_python/                  Python solutions (all days)
+aoc_python/                                        Python solutions (all days)
   day01.py
-  resources/dayXX/input.txt    (not committed)
-aoc_java/                    Maven project, Java 25 (Day 1 only)
+  resources/dayXX/input.txt                        (not committed)
+aoc_java/                                          Maven project, Java 25 (Day 1 only)
   src/main/java/com/mia_princz/aoc/common/day01/
-    Day01.java               Stream API solution
-    enterprise/              Enterprise Edition
-  src/main/resources/dayXX/input.txt    (not committed)
+    Day01.java                                     Stream API solution
+    enterprise/                                    Enterprise Edition
+  src/main/resources/dayXX/input.txt               (not committed)
 ```
 
 ## Running
