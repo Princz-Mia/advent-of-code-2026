@@ -1,0 +1,7 @@
+# Personal puzzle inputs (Advent of Code asks not to share them)
+**/resources/day*/input.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
